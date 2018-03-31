@@ -1,5 +1,9 @@
 Personal notes
 
+# React
+
+React is a declarative, efficient, and flexible JavaScript library for building user interfaces.
+
 # Babel
 
 Javascript transpiler. Actual meaning: take state o the art javascript (ES 6), and transpile it to older versions of javascript that are widely supported
